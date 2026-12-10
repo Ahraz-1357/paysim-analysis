@@ -104,4 +104,4 @@ Build a cost model to find the alert threshold with the lowest total cost, with 
 Combine several signals into a risk score and measure it with a gain chart
 Validate the rules on later days, not just the full period
 Add a Power BI page for rule performance and cost
-
+Dataset from Kaggle Dataset: PaySim Synthetic Financial Transaction Dataset  via Kaggle.
